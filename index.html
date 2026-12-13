@@ -13,7 +13,7 @@
 </head>
 <body>
   <h1>Privacy Policy for Zonarc</h1>
-  <p class="muted">Last updated: 12 December 2026</p>
+  <p class="muted">Last updated: 13 December 2026</p>
 
   <p>This Privacy Policy explains how the developer of Zonarc ("we", "us") handles your
   information in the Zonarc — Time Zone Converter mobile application (the "App").
@@ -30,15 +30,21 @@
   storage only; nothing is sent off your device.</p>
 
   <h2>Permissions</h2>
-  <p>Zonarc keeps its permissions minimal, and everything they enable is processed
-  on your device only — nothing is transmitted to us or anyone else. Two are
-  requested only when you turn the related feature on, never at launch:</p>
+  <p>Zonarc keeps its permissions minimal. Everything they enable is processed
+  on your device only, and nothing is transmitted to us or anyone else. Both
+  are optional:</p>
   <ul>
-    <li><strong>Calendar (READ_CALENDAR)</strong> — only if you turn on the
-    calendar-aware meeting suggestions. Zonarc reads the start and end times of your
-    events to steer suggestions around when you are busy. It does not read event
-    titles, attendees, locations or notes, and none of it leaves your device.</li>
-    <li><strong>Notifications (POST_NOTIFICATIONS)</strong> — only if you turn on an
+    <li><strong>Calendar (READ_CALENDAR)</strong>: optional and read-only. Zonarc
+    asks for it on a short screen during setup, where you can choose Not now, or
+    when you turn on a calendar feature in Settings. If you allow it, Zonarc reads
+    the events in the calendars you choose: their titles, start and end times,
+    whether they last all day, and the calendar's colour. It uses them for two things, which allowing access on the setup screen or the Today tab turns on together, and which each have their own switch in Settings: showing your day on the Today tab with the
+    time in each of your cities, and steering meeting suggestions around the times
+    you are busy. Event details are read on your device at the moment they are
+    shown. They are not saved by Zonarc, not copied anywhere, and never sent to us or anyone else. The one exception stays on your device: while "Avoid my calendar events" is on, Zonarc keeps the start or end time of your current or next event (never its title or details) so its home-screen widget can show its Busy until / Free until line. That time is not backed up and is never sent anywhere. Zonarc does not read attendees, locations or notes, and it
+    cannot change or delete your events. Apart from that time, the only thing Zonarc saves is which calendars you chose. You can turn either feature off in Settings, or remove
+    the permission in Android settings, at any time.</li>
+    <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: only if you turn on an
     optional reminder: the clock-change alerts, the weekly Monday briefing, a
     one-time reminder you set for a city, or the travel prompt. These are scheduled
     and shown on your device; nothing is sent to a server.</li>
